@@ -1,0 +1,136 @@
+@charset "UTF-8";
+
+@import url("https://fonts.googleapis.com/css2?family=Honk:MORF@15&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --fundo-principal: #cfcef2;
+  --texto: #222222;
+  --cor-header: #a55da6;
+  --cor-footer: #a55da6;
+  --cor-destaque1: #9688f2;
+  --cor-destaque2: #77c7d9;
+  --cor-normal: #a0d9be;
+  --cor-sombra: #80808080;
+  --font: "Honk", sans-serif;
+}
+
+body {
+  background-color: var(--cor-normal);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body.escuro {
+  --fundo-principal: #cfcef2;
+  --texto: #ffffff;
+  --cor-header: #9688f2;
+  --cor-footer: #9688f2;
+  --cor-destaque1: #a0d9be;
+  --cor-destaque2: #9688f2;
+  --cor-normal: #222222;
+  --cor-sombra: #80808080;
+}
+
+header {
+  background-color: var(--cor-header);
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-family: var(--font);
+  font-size: 3em;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--texto);
+}
+
+header nav a:hover {
+  color: var(--cor-normal);
+}
+
+main {
+  margin: 30px;
+}
+
+article h3 {
+  color: var(--texto);
+}
+
+#manga-container {
+  background-color: var(--cor-sombra);
+  margin: 20px;
+  border-radius: 10px;
+}
+
+#manga-container .manga {
+  padding: 10px;
+}
+
+#manga-container .imagem {
+  width: 100%;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+summary {
+  color: #5f2c82;
+  cursor: pointer;
+}
+
+#tabela table {
+  width: 100%;
+  border-radius: 2px;
+}
+
+table td {
+  text-align: center;
+  background-color: var(--cor-destaque1);
+  border: 1px solid #5f2c82;
+}
+
+.falta {
+  color: #0000ff;
+}
+
+.cor {
+  color: #5f2c82;
+  background-color: var(--cor-destaque2);
+  font-weight: bold;
+}
+
+footer {
+  background-color: var(--cor-footer);
+}
+
+footer p {
+  color: var(--cor-normal);
+  font-size: 0.8em;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+}
+
+@media screen and (min-width: 700px) {
+  #manga-container .manga-info {
+    max-width: 80%;
+  }
+
+  #manga-container .imagem {
+    max-width: 20%;
+  }
+
+  #tabela table {
+    width: 82vw;
+  }
+}
